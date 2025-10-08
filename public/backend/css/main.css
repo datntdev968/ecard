@@ -1,0 +1,280 @@
+.table td.center-middle, .table th.center-middle {
+    vertical-align: middle;
+}
+
+/* ===========================
+   Margin - All sides
+   =========================== */
+.m-0 {
+    margin: 0 !important;
+}
+.m-1 {
+    margin: var(--spacer-1) !important;
+}
+.m-2 {
+    margin: var(--spacer-2) !important;
+}
+.m-3 {
+    margin: var(--spacer-3) !important;
+}
+.m-4 {
+    margin: var(--spacer-4) !important;
+}
+.m-5 {
+    margin: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Margin - Top (mt-)
+   =========================== */
+.mt-0 {
+    margin-top: 0 !important;
+}
+.mt-1 {
+    margin-top: var(--spacer-1) !important;
+}
+.mt-2 {
+    margin-top: var(--spacer-2) !important;
+}
+.mt-3 {
+    margin-top: var(--spacer-3) !important;
+}
+.mt-4 {
+    margin-top: var(--spacer-4) !important;
+}
+.mt-5 {
+    margin-top: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Margin - Bottom (mb-)
+   =========================== */
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+.mb-1 {
+    margin-bottom: var(--spacer-1) !important;
+}
+.mb-2 {
+    margin-bottom: var(--spacer-2) !important;
+}
+.mb-3 {
+    margin-bottom: var(--spacer-3) !important;
+}
+.mb-4 {
+    margin-bottom: var(--spacer-4) !important;
+}
+.mb-5 {
+    margin-bottom: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Margin - Start (ms-) / Left
+   =========================== */
+.ms-0 {
+    margin-left: 0 !important;
+}
+.ms-1 {
+    margin-left: var(--spacer-1) !important;
+}
+.ms-2 {
+    margin-left: var(--spacer-2) !important;
+}
+.ms-3 {
+    margin-left: var(--spacer-3) !important;
+}
+.ms-4 {
+    margin-left: var(--spacer-4) !important;
+}
+.ms-5 {
+    margin-left: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Margin - End (me-) / Right
+   =========================== */
+.me-0 {
+    margin-right: 0 !important;
+}
+.me-1 {
+    margin-right: var(--spacer-1) !important;
+}
+.me-2 {
+    margin-right: var(--spacer-2) !important;
+}
+.me-3 {
+    margin-right: var(--spacer-3) !important;
+}
+.me-4 {
+    margin-right: var(--spacer-4) !important;
+}
+.me-5 {
+    margin-right: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Margin - X axis (mx-)
+   =========================== */
+.mx-0 {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+.mx-1 {
+    margin-left: var(--spacer-1) !important;
+    margin-right: var(--spacer-1) !important;
+}
+.mx-2 {
+    margin-left: var(--spacer-2) !important;
+    margin-right: var(--spacer-2) !important;
+}
+.mx-3 {
+    margin-left: var(--spacer-3) !important;
+    margin-right: var(--spacer-3) !important;
+}
+.mx-4 {
+    margin-left: var(--spacer-4) !important;
+    margin-right: var(--spacer-4) !important;
+}
+.mx-5 {
+    margin-left: var(--spacer-5) !important;
+    margin-right: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Margin - Y axis (my-)
+   =========================== */
+.my-0 {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+.my-1 {
+    margin-top: var(--spacer-1) !important;
+    margin-bottom: var(--spacer-1) !important;
+}
+.my-2 {
+    margin-top: var(--spacer-2) !important;
+    margin-bottom: var(--spacer-2) !important;
+}
+.my-3 {
+    margin-top: var(--spacer-3) !important;
+    margin-bottom: var(--spacer-3) !important;
+}
+.my-4 {
+    margin-top: var(--spacer-4) !important;
+    margin-bottom: var(--spacer-4) !important;
+}
+.my-5 {
+    margin-top: var(--spacer-5) !important;
+    margin-bottom: var(--spacer-5) !important;
+}
+
+/* ===========================
+   Bootstrap 3 Width Utilities
+   Compatible with Bootstrap 3.3.x
+   =========================== */
+
+/* Width percent */
+.w-0 {
+    width: 0 !important;
+}
+.w-25 {
+    width: 25% !important;
+}
+.w-50 {
+    width: 50% !important;
+}
+.w-75 {
+    width: 75% !important;
+}
+.w-100 {
+    width: 100% !important;
+}
+
+/* Auto width */
+.w-auto {
+    width: auto !important;
+}
+
+/* Max width */
+.mw-100 {
+    max-width: 100% !important;
+}
+
+/* Height percent */
+.h-25 {
+    height: 25% !important;
+}
+.h-50 {
+    height: 50% !important;
+}
+.h-75 {
+    height: 75% !important;
+}
+.h-100 {
+    height: 100% !important;
+}
+.h-auto {
+    height: auto !important;
+}
+.mh-100 {
+    max-height: 100% !important;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+.gap-1 {
+    gap: 4px !important;
+}
+.gap-2 {
+    gap: 8px !important;
+}
+.gap-3 {
+    gap: 16px !important;
+}
+.gap-4 {
+    gap: 24px !important;
+}
+.gap-5 {
+    gap: 32px !important;
+}
+label.required::after {
+    content: " *";
+    color: #e74c3c; /* Màu đỏ */
+    font-weight: bold;
+}
+
+.avatar-small {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.square-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 100%; /* Tạo tỷ lệ 1:1 → Vuông */
+    overflow: hidden;
+    border: 1px solid #ddd; /* Tùy chọn: cho khung dễ thấy */
+    border-radius: 6px; /* Tùy chọn: bo góc nhẹ */
+}
+
+.square-wrapper img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Giúp ảnh vừa khung mà KHÔNG bị cắt */
+    object-position: center;
+}
+
+.d-none {
+    display: none !important;
+}
+
+.img-thumbnail {
+    border: 2px dashed #ccc !important;
+}

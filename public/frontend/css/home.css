@@ -1,0 +1,337 @@
+.stop-scroll {
+    height: 100%;
+    overflow: hidden;
+}
+
+.home-page {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    /* display: flex; */
+    /* align-items: center; */
+    justify-content: center;
+    padding: 5px 0px;
+}
+
+.home-page-inner {
+    background-color: var(--second-color);
+    border-radius: 10px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    width: 500px;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.tab-buttons {
+    padding: 10px 10px 0 10px;
+    justify-content: center;
+    overflow: auto;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.tab-buttons li {
+    display: inline-block;
+}
+
+.tab-buttons button {
+    font-size: 14px;
+    padding: 8px 10px;
+    text-transform: uppercase;
+    font-weight: 700;
+    border: 1px solid #d4d4d4;
+    background-color: var(--second-color);
+    transition: 0.3s;
+}
+
+.tab-buttons button.active,
+.tab-buttons button:hover {
+    color: var(--second-color);
+    background-color: var(--third-color);
+}
+
+.tab-content {
+    padding: 10px 10px 20px 10px;
+}
+
+.tab-home .img-inner {
+    height: 200px;
+    width: 100%;
+}
+
+.info-person {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    margin-top: -90px;
+}
+
+.info-person .avatar img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 4px solid var(--third-color);
+}
+
+.info-person .name {
+    font-size: 21px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-person .name svg {
+    width: 18px;
+    height: 18px;
+    fill: var(--third-color);
+}
+
+.info-person .job,
+.info-person .company {
+    font-size: 15px;
+    text-transform: capitalize;
+}
+
+.info-person .button-group button {
+    background-color: var(--third-color);
+    color: var(--second-color);
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.info-person .button-group {
+    margin-top: 10px;
+}
+
+.tab-home .social {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 20px;
+    column-gap: 10px;
+    margin-top: 30px;
+}
+
+.tab-home .social .item {
+    text-align: center;
+}
+
+.tab-home .social .icon svg,
+.tab-home .social .icon img {
+    width: 30px;
+    height: 30px;
+}
+
+.tab-home .social .icon {
+    width: 60px;
+    height: 60px;
+    border: 1px solid #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.tab-home .social .icon.has-bg {
+    background-color: var(--third-color);
+    border: 1px solid var(--third-color);
+}
+
+.tab-home .social .icon.has-bg svg path {
+    fill: var(--second-color);
+}
+
+.tab-home .social .name {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.tab-about-us {
+    padding-top: 20px;
+}
+
+.tab-video,
+.tab-images {
+    padding: 0px 10px;
+}
+
+.tab-video .item,
+.tab-images .item {
+    padding: 10px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    margin-top: 20px;
+    display: block;
+}
+
+.tab-video .item iframe,
+.tab-images .item img {
+    width: 100%;
+    height: 245px;
+    border-radius: 10px;
+}
+
+.item-product {
+    padding: 10px;
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.item-product .wrap-img {
+    padding-bottom: 100%;
+}
+
+.item-product .name-product {
+    text-align: center;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 10px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.item-product .name-product:hover {
+    color: var(--third-color);
+}
+.modal-overlayyy {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    /* display: flex; */
+}
+
+.modal-overlayyy .modal-content {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    max-width: 360px;
+    width: 90%;
+    animation: fadeIn 0.3s ease;
+    position: relative;
+}
+
+.modal-overlayyy .close-btn-modal {
+    padding: 0;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+}
+
+.modal-overlayyy .close-btn-modal svg {
+    width: 20px;
+    height: 20px;
+}
+
+.modal-overlayyy .item-product {
+    margin-top: 0;
+    box-shadow: unset;
+}
+
+.modal-overlayyy .item-product .name-product {
+    font-size: 20px;
+}
+
+.item-product .des {
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.item-product .see-detail {
+    background-color: var(--third-color);
+    color: var(--second-color);
+    font-size: 16px;
+    border-radius: 30px;
+    display: inline-block;
+    padding: 7px 20px;
+    margin-top: 15px;
+    border: 1px solid var(--third-color);
+}
+
+.item-product .see-detail:hover {
+    color: var(--third-color);
+    background-color: var(--second-color);
+}
+
+/* Hiệu ứng hiện  */
+@keyframes fadeIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 550px) {
+    .home-page {
+        background-image: unset !important;
+        background-color: var(--second-color);
+        padding: 0;
+    }
+
+    .home-page-inner {
+        box-shadow: unset;
+        border-radius: 0;
+    }
+
+    .tab-buttons {
+        padding: 20px 0px 0 0px;
+    }
+
+    .tab-content {
+        padding: 10px 0 20px;
+    }
+
+    .tab-responsive {
+        padding: 0 10px;
+    }
+
+    .tab-about-us {
+        padding-top: 20px;
+    }
+
+    .info-person,
+    .tab-home .social {
+        padding: 0 10px;
+    }
+}
+
+.tab-content {
+    position: relative;
+}
+
+.tab-pane {
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.tab-pane.active {
+    opacity: 1;
+    visibility: visible;
+    position: relative;
+}

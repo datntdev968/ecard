@@ -1,0 +1,70 @@
+/* public/css/pagination-custom.css */
+
+/* Basic reset for the custom pagination */
+.custom-pagination {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+/* items */
+.custom-pagination > li {
+    display: inline-block;
+    margin: 0 3px;
+}
+
+/* anchors and spans */
+.custom-pagination > li > a,
+.custom-pagination > li > span {
+    display: inline-block;
+    min-width: 36px;
+    padding: 6px 10px;
+    text-align: center;
+    border: 1px solid #e2e6ea;
+    border-radius: 4px;
+    color: #337ab7;
+    background: transparent;
+    line-height: 1.2;
+}
+
+/* hover */
+.custom-pagination > li > a:hover {
+    background-color: #337ab7;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* active */
+.custom-pagination > li.active > span,
+.custom-pagination > li.active > a {
+    background-color: #337ab7;
+    border-color: #337ab7;
+    color: #fff;
+}
+
+/* disabled */
+.custom-pagination > li.disabled > span,
+.custom-pagination > li.disabled > a {
+    color: #aaa;
+    background: transparent;
+    border-color: #e9ecef;
+    cursor: default;
+}
+
+/* small devices: reduce padding */
+@media (max-width: 480px) {
+    .custom-pagination > li > a,
+    .custom-pagination > li > span {
+        padding: 4px 8px;
+        min-width: 28px;
+    }
+    .row > .col-sm-6.text-right {
+        text-align: left;
+        margin-top: 8px;
+    }
+}
+
+/* optional spacing for the "Hiển thị x-y" text */
+.text-muted.m-0.small {
+    margin: 6px 0;
+}
